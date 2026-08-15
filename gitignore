@@ -1,0 +1,16 @@
+# Database (contains test data, no need to commit)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
